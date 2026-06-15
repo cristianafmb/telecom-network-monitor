@@ -4,6 +4,8 @@ An enterprise-grade, real-time telemetry and connectivity dashboard built with *
 
 This system simulates a highly scalable monitoring control center designed for telecom infrastructure and fleet management, providing instantaneous data filtering and robust state handling via URL Query Parameters.
 
+**https://telecom-network-monitor.cris-portfolio.pt/**
+
 ## 🚀 Key Architectural Features
 
 * **Polymorphic UI Components:** Built strongly typed, reusable atomic components (such as `Card` and `Select`) using TypeScript generics (`ElementType`) ensuring strict type-safety and HTML semantic flexibility.
@@ -81,8 +83,6 @@ The testing strategy covers both isolated business logic (Unit) and user behavio
 
 * **Unit Testing (Vitest):** Validates pure state aggregation, latency mathematics, and fallback UI skeletons under API failure states.
 * **E2E Testing (Playwright):** Validates URL parameter binding, ensuring filters actively prune the network device table without breaking navigation history.
-
-* ** https://telecom-network-monitor.cris-portfolio.pt/ * **
 
 ### Running Tests
 ```bash
