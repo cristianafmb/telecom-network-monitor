@@ -1,0 +1,53 @@
+[
+  {
+    "id": "device-aveiro-central-01",
+    "name": "Gateway Central Aveiro",
+    "type": "Gateway",
+    "region": "Aveiro",
+    "status": "active",
+    "metrics": {
+      "latencyMs": 14,
+      "packetLoss": 0.0,
+      "throughputGbps": 4.2
+    },
+    "security": {
+      "protocol": "wpa3-enterprise",
+      "certificateStatus": "valid"
+    },
+    "lastConnected": "2026-06-15T15:30:00Z"
+  },
+  {
+    "id": "device-porto-node-04",
+    "name": "MAN Fleet Tracker PT-04",
+    "type": "Telemetry Module",
+    "region": "Porto",
+    "status": "warning",
+    "metrics": {
+      "latencyMs": 92,
+      "packetLoss": 1.4,
+      "throughputGbps": 0.8
+    },
+    "security": {
+      "protocol": "tls-1.3-encrypted",
+      "certificateStatus": "valid"
+    },
+    "lastConnected": "2026-06-15T15:32:12Z"
+  },
+  {
+    "id": "device-lisboa-edge-12",
+    "name": "Edge Router Moscavide",
+    "type": "Router",
+    "region": "Lisboa",
+    "status": "offline",
+    "metrics": {
+      "latencyMs": 0,
+      "packetLoss": 100.0,
+      "throughputGbps": 0.0
+    },
+    "security": {
+      "protocol": "tls-1.3-encrypted",
+      "certificateStatus": "expired"
+    },
+    "lastConnected": "2026-06-15T12:04:45Z"
+  }
+]
