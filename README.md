@@ -82,6 +82,8 @@ The testing strategy covers both isolated business logic (Unit) and user behavio
 * **Unit Testing (Vitest):** Validates pure state aggregation, latency mathematics, and fallback UI skeletons under API failure states.
 * **E2E Testing (Playwright):** Validates URL parameter binding, ensuring filters actively prune the network device table without breaking navigation history.
 
+* ** https://telecom-network-monitor.cris-portfolio.pt/ * **
+
 ### Running Tests
 ```bash
 # Run unit tests with vitest
